@@ -1,0 +1,7 @@
+{
+  "package": "cogvideox-portable",
+  "target": "CogVideoX",
+  "version": "v1.4.5",
+  "arch": "x86_64",
+  "salt": "7f1bad"
+}
